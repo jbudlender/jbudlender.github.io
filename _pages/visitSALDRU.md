@@ -17,7 +17,7 @@ I co-convene the 2026 seminar series with [Amy Thornton](https://saldru.uct.ac.z
 
 I am also a co-organizer of the SALDRU-ERSA December Workshop, an annual workshop held each December at UCT, organised by SALDRU and [Economic Research Southern Africa](https://econrsa.org) (ERSA). The aim of the December workshop is to encourage overseas-based researchers to present frontier Economics research in South Africa, as well as provide a venue for local researchers to engage with and present this kind of work.
 
-The 2026 edition of the workshop is scheduled for 14 and 15 December 2026. A call for papers will be released soon.
+The 2026 edition of the workshop is scheduled for 14 and 15 December 2026 -- and the call for papers is live! The submission deadline is 1 September 2026. **Please submit [here](https://econrsa.org/events/call-for-papers-2026-saldru-ersa-december-workshop-on-frontiers-in-applied-economics-for-developing-countries/)**.
 
 You can read about the 2025 SALDRU-ERSA December Workshop [here](https://saldru.uct.ac.za/articles/2026-01-28-saldru-and-ersa-co-host-second-edition-annual-december-workshop), which had Taryn Dinkelman and Joe Kaboski presenting keynote lectures ([full programme](https://saldru.uct.ac.za/sites/default/files/media/documents/saldru_uct_ac_za/2760/programme-v1.pdf)).
 
