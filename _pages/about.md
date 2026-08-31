@@ -38,6 +38,6 @@ I received my PhD in Economics from the University of Massachusetts, Amherst in 
 
 * * *
 
-**The call for papers for the 2026 SALDRU-ERSA December Workshop is now live! The submission deadline is 1 September 2026. For more information and to submit your paper, please [click here](https://econrsa.org/events/call-for-papers-2026-saldru-ersa-december-workshop-on-frontiers-in-applied-economics-for-developing-countries/)**.
+**The call for papers for the 2026 SALDRU-ERSA December Workshop is now live! The submission deadline is 3 September 2026. For more information and to submit your paper, please [click here](https://econrsa.org/events/call-for-papers-2026-saldru-ersa-december-workshop-on-frontiers-in-applied-economics-for-developing-countries/)**.
 
 * * *

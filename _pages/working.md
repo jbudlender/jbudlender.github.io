@@ -30,14 +30,14 @@ When firm productivity or product demand rises, workers typically share in the g
 
 * * *
 
-**Racial segregation in South African formal sector firms** with Ihsaan Bassier  
-<small>[R&R at _[Journal of Stratification Economics](https://online.ucpress.edu/jse)_ | This research was supported by funding from the [SA-TIED](https://sa-tied.wider.unu.edu/) programme]
-
-* * *
-
 <br/><br/>
 
 #### Working Papers
+
+* * *
+
+**Racial segregation in South African firms** with Ihsaan Bassier  
+<small>[[August 2026 version](https://www.wider.unu.edu/sites/default/files/Publications/Working-paper/PDF/wp2026-90-racial-segregation-south-african-firms.pdf) | R&R at _[Journal of Stratification Economics](https://online.ucpress.edu/jse)_]
 
 * * *
 
