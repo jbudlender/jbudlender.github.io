@@ -35,9 +35,3 @@ Other (often-related) interests include the economic history and long-run effect
 Causal inference methods are an important part of my research toolkit. I often work with large administrative datasets, and also use and collect household survey data. I am currently running a multiyear longitudinal household survey ("sentinel site") with the [Bulungula Incubator](https://bulungulaincubator.org).
 
 I received my PhD in Economics from the University of Massachusetts, Amherst in September 2024, under the primary supervision of Arindrajit Dube.  
-
-* * *
-
-**The call for papers for the 2026 SALDRU-ERSA December Workshop is now live! The submission deadline is 3 September 2026. For more information and to submit your paper, please [click here](https://econrsa.org/events/call-for-papers-2026-saldru-ersa-december-workshop-on-frontiers-in-applied-economics-for-developing-countries/)**.
-
-* * *
